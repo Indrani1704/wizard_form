@@ -17,7 +17,7 @@ export default function Navbar() {
       <div className="flex items-center gap-3">
 
         <Avatar
-          src="public/img/indrani.jpg"
+          src="./img/indrani.jpg"
           alt="profile"
           sx={{ width: 36, height: 36 }}
         />
